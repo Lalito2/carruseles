@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+
+# Herramientas locales y assets internos (solo publicar carpetas de carruseles)
+assets/
+demo_carrusel/
+preview_slides/
+generar_carrusel_tweet.py
+simular_feed_ig.py
+REGLAS_CARRUSEL.md
